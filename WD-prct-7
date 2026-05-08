@@ -1,0 +1,41 @@
+<html>
+<head>
+    <title> Tribute to Chandra Shekhar Azad </title>
+</head>
+<body>
+
+<div>
+<nav>
+ <a href="#life">Life</a>
+ <a href="#works">Works</a>
+ <a href="#legacy">Legacy</a>
+</nav>
+</div>
+
+<div>
+<header>
+ <h1> Chandra Shekhar Azad </h1>
+ <p>The Fearless Revolutionary</p>
+</header>
+</div>
+
+<div id="life">
+<h2>Life</h2>
+<img src="C:\Users\ADITYA\Downloads\Chandra shekhar azad.jpg" alt="Chandra Shekhar Azad">
+<p> Born as Chandra Shekhar Tiwari, he was a daring revolutionary who reorganized the Hindustan Republican Association (HRA) and became one of India's most wanted freedom fighters under the name "Azad" (The Free). </p>
+</div>
+
+<div id="works">
+<h2>Works</h2>
+<p><b>HSRA Formation</b> - He transformed the HRA into the Hindustan Socialist Republican Association, mentor to revolutionaries like Bhagat Singh, aiming for complete independence through any means necessary.</p>
+<p><b>Kakori Conspiracy</b> - He played a central role in the 1925 Kakori train robbery to secure funds for the revolutionary cause against the British Raj.</p>
+<p><b>Alfred Park Resistance</b> - True to his vow of never being captured alive, he fought a lone battle against a massive police force in Allahabad, using his final bullet on himself to remain "Azad."</p>
+</div>
+
+<div id="legacy">
+<h2>Legacy</h2>
+<p>Azad’s fierce patriotism and refusal to surrender made him a symbol of ultimate sacrifice. His name remains synonymous with courage and the uncompromising spirit of the Indian youth in the struggle for liberty.</p>
+</div>
+
+</body>
+</html>
